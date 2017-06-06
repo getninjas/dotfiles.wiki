@@ -1,5 +1,3 @@
-# Dotfiles
-
 ## Emacs
 
 _Configurações foram testadas usando Spacemacs, podem ser bem diferentes com Emacs padrão._
