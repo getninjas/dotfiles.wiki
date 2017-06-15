@@ -1,4 +1,4 @@
-# Rubocop
+## Rubocop
 
 Abra as configurações do Atom `command + ,` ou navegue `Atom -> Preferences...`:
 
@@ -23,3 +23,26 @@ Pode ser via search menu:
 Ou você pode habilitar o auto correct após o save nas configurações do plugin:
 
 ![Auto Correct on Save](https://user-images.githubusercontent.com/116234/27195561-a52166a6-51dd-11e7-954a-e8fb94105841.png)
+
+## SASS Lint
+
+Abra as configurações do Atom `command + ,` ou navegue `Atom -> Preferences...`:
+
+![Open Preferences](https://user-images.githubusercontent.com/116234/27195143-f4e51798-51db-11e7-9b85-1f081af21560.png)
+
+Digite sass-lint na busca e instale o `linter-sass-lint` clicando no botão Install:
+
+![Install Linter](https://user-images.githubusercontent.com/116234/27195780-7413a4a6-51de-11e7-8793-93b0b73b532a.png)
+
+Ao abrir um arquivo de CSS, você será notificado dos lints:
+
+![Linter Check](https://user-images.githubusercontent.com/116234/27195822-9cd78b3c-51de-11e7-9525-319f652356a6.png)
+
+Na barra de status mostra os lints, porém há uma abinha com uma setinha pra cima com a possibilidade de visualizar todas as notificações:
+
+![Linter Status Bar](https://user-images.githubusercontent.com/116234/27195840-afcf0bfc-51de-11e7-8e0c-3c3980325866.png)
+
+Ao clicar na aba de setinha, é listado todas as notificações:
+
+![Linter Notifications](https://user-images.githubusercontent.com/116234/27195903-f0202e2a-51de-11e7-9c65-da27ce4ff98f.png)
+
