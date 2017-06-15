@@ -24,3 +24,20 @@ Exemplo de como as mensagens de erro são visualizadas:
 
 ![](https://s3.amazonaws.com/gn-github-files/vim-syntastic-eslint-01.png)
 ![](https://s3.amazonaws.com/gn-github-files/vim-syntastic-eslint-02.png)
+
+# .sass-lint.yml
+
+Para rodar o sass-lint no projeto, você vai precisar instalar o módulo do sass-lint globalmente. Isso porque o plugin não lê a pasta `node_modules/.bin` (em breve vamos fazer um PR pra isso 😄 ).
+
+Recomendamos o uso do plugin `vim-sass-lint`, que também usa o Syntastic pra fazer o lint: https://github.com/gcorne/vim-sass-lint.
+
+É necessário adicionar no `.vimrc` o syntastic checker, dessa forma:
+
+```vim
+let g:syntastic_sass_checkers=["sasslint"]
+let g:syntastic_scss_checkers=["sasslint"]
+```
+
+Exemplo de como o vim exibe os erros do sass-lint:
+
+![](https://s3.amazonaws.com/gn-github-files/vim-syntastic-sasslint.png)
