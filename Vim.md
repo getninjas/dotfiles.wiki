@@ -11,7 +11,7 @@ Pra que o eslint se comunique com o [Syntastic](https://github.com/vim-syntastic
 Dentro do `.vimrc`, se você trabalha com o `jshint` também, precisa mudar a configuração do `syntastic_checker` pro JavaScript, pra poder contemplar os dois linters, da seguinte forma:
 
 ```Vim
-autocmd FileType javascript let b:syntastic_checkers = findfile('.eslintrc', '.;') != '' ? ['eslint'] : ['jshint']
+autocmd FileType javascript let b:syntastic_checkers = findfile('.eslintrc.json', '.;') != '' ? ['eslint'] : ['jshint']
 ```
 
 Feito isso, basta utilizar o editor, e as mensagens de erro irão aparecer com um signal em cada linha ou na loc list.
