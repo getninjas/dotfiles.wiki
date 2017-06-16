@@ -1,3 +1,10 @@
+## Intalações de plugins
+
+Após cada instalação de um plugin, é preciso lembrar de dar `reload` no próprio VSCode
+
+![Search](https://github.com/iondrimba/images/blob/master/reload.PNG)
+
+
 ## ESLint - .eslintrc.json
 
 Considerando que já exista o arquivo `.eslintrc.json` no projeto, acesse o painel de extensões `(CTRL+Shift+X)`.
@@ -12,7 +19,7 @@ Digite ESlint e procure pela extensão ESLint de autoria Dirk Baeumer. (é a mai
 
 Por padrão a extensão valida o código ao digitar.
 
-Se preferir que os fixes sejam feitos automaticamentes no save, vá em `File > Preferences > Settings` ou `CTRL +,`
+Se preferir que os fixes sejam feitos automaticamente no save, vá em `File > Preferences > Settings` ou `CTRL +,`
 
 Busque por `ESLint`
 
@@ -33,3 +40,17 @@ Para mudar as configurações padrões como, `validate onType` , vá em `File > 
 Busque por `sasslint`
 
 ![Search](https://github.com/iondrimba/images/blob/master/sass-lint-config.PNG)
+
+## Rubocop- .rubocop.yml
+
+Considerando que já exista o arquivo `.rubocop.yml` no projeto, acesse o painel de extensões `(CTRL+Shift+X)`.
+
+Busque por `rubocop`
+
+![Search](https://github.com/iondrimba/images/blob/master/rubocop.PNG)
+
+Para mudar as configurações padrões vá em `File > Preferences > Settings` ou `CTRL +,`
+
+Busque por `rubocop`
+
+![Search](https://github.com/iondrimba/images/blob/master/rubocop-config.PNG)
