@@ -17,3 +17,19 @@ Se preferir que os fixes sejam feitos automaticamentes no save, vá em `File > P
 Busque por `ESLint`
 
 ![Search](https://github.com/iondrimba/images/blob/master/config.PNG)
+
+## Sass Lint- .sass-lint.yml
+
+Considerando que já exista o arquivo `.sass-lint.yml` no projeto, acesse o painel de extensões `(CTRL+Shift+X)`.
+
+É preciso também ter o sass-lint instalado via NPM `npm install -g sass-lint`  https://github.com/sasstools/sass-lint
+
+Digite Sass Linte procure pela extensão Sass Lint de autoria glen-84. (é a mais pouplar)
+
+![Search](https://github.com/iondrimba/images/blob/master/sass-lint.PNG)
+
+Para mudar as configurações padrões como, `validate onType` , vá em `File > Preferences > Settings` ou `CTRL +,`
+
+Busque por `sasslint`
+
+![Search](https://github.com/iondrimba/images/blob/master/sass-lint-config.PNG)
