@@ -9,3 +9,11 @@ Caso não tenha instalado as configurações `eslint-config-getninjas` siga http
 Digite ESlint e procure pela extensão ESLint de autoria Dirk Baeumer. (é a mais pouplar)
 
 ![Search](https://github.com/iondrimba/images/blob/master/extension.PNG)
+
+Por padrão a extensão valida o código ao digitar.
+
+Se preferir que os fixes sejam feitos automaticamentes no save, vá em `File > Preferences > Settings` ou `CTRL +,`
+
+Busque por `ESLint`
+
+![Search](https://github.com/iondrimba/images/blob/master/config.PNG)
