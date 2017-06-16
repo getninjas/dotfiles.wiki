@@ -13,7 +13,7 @@ Caso não tenha instalado as configurações `eslint-config-getninjas` siga http
 
 ![Search](https://github.com/iondrimba/images/blob/master/search.PNG)
 
-Digite ESlint e procure pela extensão ESLint de autoria Dirk Baeumer. (é a mais pouplar)
+Digite ESlint e procure pela extensão ESLint de autoria Dirk Baeumer. (é a mais popular)
 
 ![Search](https://github.com/iondrimba/images/blob/master/extension.PNG)
 
@@ -31,7 +31,7 @@ Considerando que já exista o arquivo `.sass-lint.yml` no projeto, acesse o pain
 
 É preciso também ter o sass-lint instalado via NPM `npm install -g sass-lint`  https://github.com/sasstools/sass-lint
 
-Digite Sass Linte procure pela extensão Sass Lint de autoria glen-84. (é a mais pouplar)
+Digite Sass Linte procure pela extensão Sass Lint de autoria glen-84. (é a mais popular)
 
 ![Search](https://github.com/iondrimba/images/blob/master/sass-lint.PNG)
 
