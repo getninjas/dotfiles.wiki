@@ -31,7 +31,7 @@ Considerando que já exista o arquivo `.sass-lint.yml` no projeto, acesse o pain
 
 É preciso também ter o sass-lint instalado via NPM `npm install -g sass-lint`  https://github.com/sasstools/sass-lint
 
-Digite Sass Linte procure pela extensão Sass Lint de autoria glen-84. (é a mais popular)
+Digite Sass Lint procure pela extensão Sass Lint de autoria glen-84. (é a mais popular)
 
 ![Search](https://github.com/iondrimba/images/blob/master/sass-lint.PNG)
 
